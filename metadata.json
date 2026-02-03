@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of AAT Digital Learning Hub",
+  "description": "A comprehensive digital knowledge hub for Auto Alliance (Thailand) featuring AI-powered search, image analysis, and multi-lingual text-to-speech support for training materials.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
